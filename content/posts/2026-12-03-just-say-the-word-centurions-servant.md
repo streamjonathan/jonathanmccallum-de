@@ -28,8 +28,8 @@ Lies es in Matthäus 8:5-13 und Lukas 7:1-10.
 
 Weiterlesen:
 
+- [Der Knecht des Hauptmanns: Sprich nur ein Wort — Matthew 8:5-13](https://jonathanmccallum-de.pages.dev/2026/11/24/the-centurions-servant/)
 - [Die kanaanäische Frau: Auch die Hündlein essen von den Brosamen](https://jonathanmccallum-de.pages.dev/2026/11/24/the-canaanite-woman/)
 - [Der dienende König: Er wusch ihnen die Füße](https://jonathanmccallum-de.pages.dev/2026/11/24/the-servant-king/)
 - [Der unbarmherzige Knecht: Viel vergeben, wenig vergebend](https://jonathanmccallum-de.pages.dev/2026/11/24/the-unforgiving-servant/)
 - [Der Gelähmte durch das Dach: Sie ließen ihn hinab](https://jonathanmccallum-de.pages.dev/2026/11/24/the-paralysed-man-through-the-roof/)
-- [Der Aussätzige wird geheilt: Ich will's tun, sei gereinigt](https://jonathanmccallum-de.pages.dev/2026/11/24/the-leper-healed/)
